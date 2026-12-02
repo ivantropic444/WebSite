@@ -32,3 +32,4 @@ Lo más reciente, arriba. Horas de Madrid.
 - 7 nov 2026, 19:46 (Madrid): añadidos GTA 6 y los 212 GB (Tendencias, 13:00) y Una antena hecha de luz (vídeo 3D, 18:00).
 - 8 nov 2026, 19:46 (Madrid): añadido Juegos de hace 30 años (Tendencias, 13:00). El vídeo de las 18:00 no salió (Metricool sin cupo).
 - 1 dic 2026, 19:46 (Madrid): añadido «¿Por qué soplábamos los cartuchos?» (reel de IG + TikTok, 1 dic 18:00). Primer post tras la pausa por falta de cupo en Metricool.
+- 2 dic 2026, 19:46 (Madrid): añadidos Xbox en la nube por horas (Tendencias, 13:00) y Cartucho frente a CD (reel de IG + TikTok, 18:00).
