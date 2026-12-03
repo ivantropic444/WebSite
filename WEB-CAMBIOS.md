@@ -33,3 +33,4 @@ Lo más reciente, arriba. Horas de Madrid.
 - 8 nov 2026, 19:46 (Madrid): añadido Juegos de hace 30 años (Tendencias, 13:00). El vídeo de las 18:00 no salió (Metricool sin cupo).
 - 1 dic 2026, 19:46 (Madrid): añadido «¿Por qué soplábamos los cartuchos?» (reel de IG + TikTok, 1 dic 18:00). Primer post tras la pausa por falta de cupo en Metricool.
 - 2 dic 2026, 19:46 (Madrid): añadidos Xbox en la nube por horas (Tendencias, 13:00) y Cartucho frente a CD (reel de IG + TikTok, 18:00).
+- 3 dic 2026, 19:46 (Madrid): añadidos Steam cancela su festival de demos (Tendencias, 13:00) y ¿Por qué se calientan las consolas? (vídeo 3D, IG + TikTok, 18:00).
