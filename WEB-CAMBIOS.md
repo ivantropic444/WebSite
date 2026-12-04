@@ -34,3 +34,4 @@ Lo más reciente, arriba. Horas de Madrid.
 - 1 dic 2026, 19:46 (Madrid): añadido «¿Por qué soplábamos los cartuchos?» (reel de IG + TikTok, 1 dic 18:00). Primer post tras la pausa por falta de cupo en Metricool.
 - 2 dic 2026, 19:46 (Madrid): añadidos Xbox en la nube por horas (Tendencias, 13:00) y Cartucho frente a CD (reel de IG + TikTok, 18:00).
 - 3 dic 2026, 19:46 (Madrid): añadidos Steam cancela su festival de demos (Tendencias, 13:00) y ¿Por qué se calientan las consolas? (vídeo 3D, IG + TikTok, 18:00).
+- 4 dic 2026, 19:47 (Madrid): añadidos 25 años y todavía en torneos (Tendencias, 13:00) y ¿Por qué tan pocos colores en 16 bits? (reel de IG + TikTok, 18:00).
