@@ -35,3 +35,4 @@ Lo más reciente, arriba. Horas de Madrid.
 - 2 dic 2026, 19:46 (Madrid): añadidos Xbox en la nube por horas (Tendencias, 13:00) y Cartucho frente a CD (reel de IG + TikTok, 18:00).
 - 3 dic 2026, 19:46 (Madrid): añadidos Steam cancela su festival de demos (Tendencias, 13:00) y ¿Por qué se calientan las consolas? (vídeo 3D, IG + TikTok, 18:00).
 - 4 dic 2026, 19:47 (Madrid): añadidos 25 años y todavía en torneos (Tendencias, 13:00) y ¿Por qué tan pocos colores en 16 bits? (reel de IG + TikTok, 18:00).
+- 5 dic 2026, 19:46 (Madrid): añadidos el planeta a 25 años luz (Tendencias, 13:00) y Robot contra las tareas de casa (vídeo 3D, IG + TikTok, 18:00).
