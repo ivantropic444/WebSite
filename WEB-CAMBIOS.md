@@ -36,3 +36,4 @@ Lo más reciente, arriba. Horas de Madrid.
 - 3 dic 2026, 19:46 (Madrid): añadidos Steam cancela su festival de demos (Tendencias, 13:00) y ¿Por qué se calientan las consolas? (vídeo 3D, IG + TikTok, 18:00).
 - 4 dic 2026, 19:47 (Madrid): añadidos 25 años y todavía en torneos (Tendencias, 13:00) y ¿Por qué tan pocos colores en 16 bits? (reel de IG + TikTok, 18:00).
 - 5 dic 2026, 19:46 (Madrid): añadidos el planeta a 25 años luz (Tendencias, 13:00) y Robot contra las tareas de casa (vídeo 3D, IG + TikTok, 18:00).
+- 6 dic 2026, 19:46 (Madrid): añadidos Tu tarjeta gráfica tiene un cerebro de IA (Tendencias, 13:00) y ¿Por qué los mandos de los 90 tenían cable? (reel de IG + TikTok, 18:00).
