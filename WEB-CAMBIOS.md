@@ -38,3 +38,4 @@ Lo más reciente, arriba. Horas de Madrid.
 - 5 dic 2026, 19:46 (Madrid): añadidos el planeta a 25 años luz (Tendencias, 13:00) y Robot contra las tareas de casa (vídeo 3D, IG + TikTok, 18:00).
 - 6 dic 2026, 19:46 (Madrid): añadidos Tu tarjeta gráfica tiene un cerebro de IA (Tendencias, 13:00) y ¿Por qué los mandos de los 90 tenían cable? (reel de IG + TikTok, 18:00).
 - 7 dic 2026, 19:46 (Madrid): añadidos 11.000 novedades en Steam en un mes (Tendencias, 13:00) y Una mano robótica movida por agua (vídeo 3D, IG + TikTok, 18:00).
+- 8 dic 2026, 19:46 (Madrid): añadido «Soul»: el invento misterioso (Tendencias, 13:00). La historia de las 13:30 y el reel de las 18:00 no salieron: Metricool se quedó sin cupo.
